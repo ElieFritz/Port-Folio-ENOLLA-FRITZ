@@ -1,4 +1,26 @@
+# Fritz ENOLLA, portfolio. Tous les robots sont les bienvenus : moteurs de recherche
+# et assistants IA (recherche, réponses, citations).
 User-agent: *
 Allow: /
 
-Sitemap: https://enollafritz.me/sitemap.xml
+# Moteurs de recherche et assistants IA, autorisés explicitement
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://www.enollafritz.me/sitemap.xml
+# Résumé du profil pour les assistants IA : https://www.enollafritz.me/llms.txt

@@ -1,7 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
-    <loc>https://enollafritz.me/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://www.enollafritz.me/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://www.enollafritz.me/assets/og-fritz-enolla.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.enollafritz.me/assets/portrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.enollafritz.me/assets/mboa1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.enollafritz.me/assets/mboa4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.enollafritz.me/assets/va-au-bout-90-femmes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.enollafritz.me/assets/meta-conversations.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.enollafritz.me/assets/lumina-ad.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.enollafritz.me/assets/saba1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.enollafritz.me/assets/inf1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.enollafritz.me/assets/vp-sign4.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://www.enollafritz.me/assets/mboa-glow-aftermovie-poster.jpg</video:thumbnail_loc>
+      <video:title>Aftermovie Mboa Glow</video:title>
+      <video:description>Campagne terrain Octobre Rose de Nemalia dans les rues de Douala : stand, ambassadrices et rencontres.</video:description>
+      <video:content_loc>https://www.enollafritz.me/assets/mboa-glow-aftermovie.mp4</video:content_loc>
+      <video:duration>89</video:duration>
+      <video:publication_date>2026-11-10</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.enollafritz.me/assets/nemalia-spot-poster.jpg</video:thumbnail_loc>
+      <video:title>Spot boutique Nemalia</video:title>
+      <video:description>Spot vidéo présentant les routines soin de la boutique Nemalia à Douala.</video:description>
+      <video:content_loc>https://www.enollafritz.me/assets/nemalia-spot.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-11-10</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.enollafritz.me/assets/spot-pub-poster.jpg</video:thumbnail_loc>
+      <video:title>Capsule de conversion « Entrepreneur au Cameroun ? »</video:title>
+      <video:description>Capsule publicitaire verticale de 15 secondes pour une offre de services aux entrepreneurs.</video:description>
+      <video:content_loc>https://www.enollafritz.me/assets/spot-pub.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-10</video:publication_date>
+    </video:video>
   </url>
 </urlset>

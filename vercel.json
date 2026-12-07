@@ -4,14 +4,34 @@
   "outputDirectory": ".",
   "cleanUrls": true,
   "redirects": [
-    { "source": "/projects/:path*", "destination": "/#work", "permanent": true },
-    { "source": "/admin", "destination": "/#work", "permanent": true }
+    {
+      "source": "/projects/:path*",
+      "destination": "/#work",
+      "permanent": true
+    },
+    {
+      "source": "/admin",
+      "destination": "/#work",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=604800" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
       ]
     }
   ]
